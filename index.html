@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة التميز المؤسسي والجودة التفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>أتقن مهارات التميز الإداري اليوم!</h1>
+        <p class="subtitle">اختر موضوعك المفضل وابدأ تجربة التعلم التفاعلية مع الاختبارات وتمارين السحب والإفلات.</p>
+
+        <div class="button-grid">
+            <button id="btn-excellence" class="main-button color-red">مفهوم التميز المؤسسي</button>
+
+            <button id="btn-quality" class="main-button color-green">مفهوم الجودة</button>
+
+            <button id="btn-relation" class="main-button color-blue">العلاقة والتكامل</button>
+
+            <button id="btn-leadership" class="main-button color-yellow">القيادة والنماذج العالمية</button>
+        </div>
+        
+        <div id="drag-drop-quality" class="quiz-section" style="display: none;">
+            <h2>تمرين: مطابقة مفاهيم الجودة</h2>
+            <p>اسحب المصطلحات وأفلتها على التعريف الصحيح لها.</p>
+
+            <div class="drag-drop-container">
+                <div id="terms-to-drag" class="drag-items-list">
+                    <div id="term-1" class="drag-item" draggable="true" data-correct-zone="zone-1">مدى مطابقة المنتج أو الخدمة لاحتياجات العميل</div>
+                    <div id="term-2" class="drag-item" draggable="true" data-correct-zone="zone-2">التحسين المستمر ومشاركة العاملين والوقاية من الأخطاء</div>
+                </div>
+
+                <div class="drop-zones-list">
+                    <div id="zone-1" class="drop-zone" data-zone-id="zone-1">
+                        <p>التعريف الأساسي لمفهوم الجودة:</p>
+                    </div>
+                    <div id="zone-2" class="drop-zone" data-zone-id="zone-2">
+                        <p>مبادئ إدارة الجودة الشاملة (TQM):</p>
+                    </div>
+                </div>
+            </div>
+
+            <button id="check-btn" class="main-button color-blue">تحقق من الإجابة</button>
+            <p id="result-message" style="font-weight: bold; margin-top: 15px;"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
